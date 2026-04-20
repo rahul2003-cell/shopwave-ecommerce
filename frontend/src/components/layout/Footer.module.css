@@ -1,0 +1,19 @@
+.footer { background:var(--card,#1A1A2A); border-top:1px solid var(--border); padding:60px 0 0; margin-top:80px; }
+.grid { max-width:1280px; margin:0 auto; padding:0 24px; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:48px; }
+@media(max-width:768px){.grid{grid-template-columns:1fr 1fr;}.brand{grid-column:1/-1;}}
+@media(max-width:480px){.grid{grid-template-columns:1fr;}}
+.brand p { color:var(--text-secondary); font-size:14px; line-height:1.7; margin:16px 0 20px; max-width:280px; }
+.logo { display:flex; align-items:center; gap:8px; font-family:'Space Grotesk',sans-serif; font-size:20px; font-weight:700; color:var(--text-primary); }
+.logo span { color:var(--primary); }
+.logoIcon { width:28px; height:28px; background:var(--gradient-primary); border-radius:7px; display:flex; align-items:center; justify-content:center; }
+.socials { display:flex; gap:10px; }
+.social { width:36px; height:36px; border-radius:10px; background:rgba(255,255,255,0.05); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; color:var(--text-secondary); transition:all 0.2s; }
+.social:hover { color:var(--primary); border-color:var(--primary); background:rgba(255,107,53,0.1); }
+.col h4 { font-size:13px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-muted); margin-bottom:16px; }
+.col a { display:block; font-size:14px; color:var(--text-secondary); margin-bottom:10px; transition:color 0.2s; }
+.col a:hover { color:var(--primary); }
+.contact { display:flex; align-items:center; gap:8px; font-size:14px; color:var(--text-secondary); margin-bottom:10px; }
+.bottom { border-top:1px solid var(--border); padding:20px 24px; max-width:1280px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+.bottom span { font-size:13px; color:var(--text-muted); }
+.badges { display:flex; gap:8px; flex-wrap:wrap; }
+.tech { padding:3px 10px; background:rgba(255,107,53,0.08); border:1px solid rgba(255,107,53,0.2); border-radius:999px; font-size:11px; font-weight:600; color:var(--primary); }

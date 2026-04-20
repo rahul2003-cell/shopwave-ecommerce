@@ -1,0 +1,41 @@
+.page { min-height:100vh; padding:40px 0 80px; }
+.back { display:inline-flex; align-items:center; gap:8px; font-size:13px; color:var(--text-muted); margin-bottom:24px; transition:color 0.2s; }
+.back:hover { color:var(--text-primary); }
+.header { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:32px; flex-wrap:wrap; gap:16px; }
+.title { font-size:28px; margin-bottom:4px; }
+.date { font-size:14px; color:var(--text-secondary); }
+.tracker { display:flex; align-items:center; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:28px 24px; margin-bottom:32px; overflow-x:auto; }
+.trackStep { display:flex; align-items:center; flex-shrink:0; }
+.trackCircle { width:28px; height:28px; border-radius:50%; border:2px solid var(--border); display:flex; align-items:center; justify-content:center; background:var(--surface); flex-shrink:0; transition:all 0.3s; }
+.trackDone .trackCircle { background:var(--success); border-color:var(--success); color:#fff; }
+.trackActive .trackCircle { background:var(--primary); border-color:var(--primary); box-shadow:0 0 12px rgba(255,107,53,0.5); }
+.trackDot { width:8px; height:8px; border-radius:50%; background:#fff; }
+.trackLabel { font-size:11px; font-weight:600; color:var(--text-muted); margin-left:8px; white-space:nowrap; }
+.trackDone .trackLabel, .trackActive .trackLabel { color:var(--text-primary); }
+.trackLine { flex:1; height:2px; background:var(--border); margin:0 12px; min-width:32px; }
+.trackDone .trackLine { background:var(--success); }
+.layout { display:grid; grid-template-columns:1fr 320px; gap:24px; align-items:start; }
+@media(max-width:900px){.layout{grid-template-columns:1fr;}}
+.main { display:flex; flex-direction:column; gap:20px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; }
+.cardTitle { display:flex; align-items:center; gap:10px; font-size:16px; font-weight:700; margin-bottom:20px; }
+.items { display:flex; flex-direction:column; gap:14px; }
+.item { display:flex; align-items:center; gap:14px; padding-bottom:14px; border-bottom:1px solid var(--border); }
+.item:last-child { border-bottom:none; padding-bottom:0; }
+.itemImg { width:60px; height:60px; border-radius:12px; overflow:hidden; background:var(--surface-2,#12121E); display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--text-muted); }
+.itemImg img { width:100%; height:100%; object-fit:cover; }
+.itemInfo { flex:1; }
+.itemName { font-size:14px; font-weight:600; margin-bottom:4px; }
+.itemMeta { font-size:13px; color:var(--text-secondary); }
+.itemTotal { font-size:15px; font-weight:700; flex-shrink:0; }
+.address { font-size:14px; color:var(--text-secondary); line-height:1.8; }
+.address strong { color:var(--text-primary); }
+.summary { display:flex; flex-direction:column; gap:20px; position:sticky; top:90px; }
+.summaryRows { display:flex; flex-direction:column; gap:12px; margin-bottom:16px; }
+.summRow { display:flex; justify-content:space-between; font-size:14px; color:var(--text-secondary); }
+.free { color:var(--success); font-weight:600; }
+.summTotal { display:flex; justify-content:space-between; align-items:baseline; font-size:16px; padding-top:14px; border-top:1px solid var(--border); margin-bottom:16px; }
+.summTotal strong { font-size:22px; font-weight:800; }
+.payStatus { display:flex; flex-direction:column; gap:8px; }
+.payId { font-size:11px; color:var(--text-muted); font-family:monospace; }
+.trackNum { font-size:14px; font-weight:600; font-family:monospace; color:var(--accent); }
